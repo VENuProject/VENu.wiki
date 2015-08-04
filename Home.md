@@ -1,5 +1,7 @@
 # Welcome to the VENu wiki!
 
+NOTE: This Wiki has not been updated in some time. A better place to visit is the Redmine page [here](https://cdcvs.fnal.gov/redmine/projects/ubooneoffline/wiki/VENu).
+
 ## Event insertion
 
 Events are currently implemented in the display_JSON scene using the DrawParticleSpacePoints.js script. It relies upon a C\# script called SimpleJSON which can be found [here](http://wiki.unity3d.com/index.php/SimpleJSON). The DrawParticleSpacePoints.js script reads in data in the Argo event display format (JSON). The datafile is currently hard coded in. 
