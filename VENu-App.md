@@ -1,0 +1,2 @@
+Icon images and logos are in https://github.com/mibass/VENu/tree/master/VENuFigures.
+`.xcf` files have to be opened with GIMP. I used the "layer via copy/cut" plug-in: http://some-gimp-plugins.com/contents/en/extensions/002/. Once dowloaded, the script `layer-via-copy-cut.py` must be copied in `/Applications/Gimp.app/Contents/Resources/lib/gimp/2.0/plug-ins/` on a Mac, and make sure is executable.
